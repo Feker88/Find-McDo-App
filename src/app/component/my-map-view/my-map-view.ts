@@ -1,6 +1,8 @@
-import { Attribute, Component} from '@angular/core';
+import { Component, EventEmitter, Input, Output, SimpleChanges} from '@angular/core';
 import { LeafletDirective} from '@bluehalo/ngx-leaflet';
 import {latLng, MapOptions, tileLayer} from 'leaflet';
+import { City } from '../../models/city';
+import { Restaurant } from '../../models/restaurants';
 @Component({
   selector: 'app-my-map-view',
   imports: [LeafletDirective],
@@ -8,6 +10,14 @@ import {latLng, MapOptions, tileLayer} from 'leaflet';
   styleUrl: './my-map-view.scss',
 })
 export class MyMapView {
+
+  //Input to receive value from home component
+@Input() city: City |undefined
+
+//output to  emit restaurant to overlay
+@Output() macdoSelected = new EventEmitter<Restaurant>(); 
+
+
 public options: MapOptions = 
   { 
     zoom : 6.2,
@@ -20,7 +30,19 @@ public options: MapOptions =
       )
     ]  
   };
-  constructor()
-  {
-  } 
+//log values changes to test the search-->home-->map flow
+
+  ngOnChanges(changes: SimpleChanges<MyMapView>) {
+    if (changes.city) {
+      console.log(`Previous city: ${JSON.stringify(changes.city.previousValue)}`);
+      console.log(`Current city : ${JSON.stringify(changes.city.currentValue)}`);
+       console.log(`Is first ${JSON.stringify(changes.city.firstChange)}`);
+    }
+
+    //Hard coded restaurant @ouput to send to  Home page ; --> thoem to be replaced by map marks
+    this.macdoSelected.emit({name:"macdo bussy",adress:"Bussy saint george"})
+    
+  }
+  
+  
 }

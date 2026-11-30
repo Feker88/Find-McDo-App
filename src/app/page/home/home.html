@@ -1,5 +1,5 @@
 <div class="home">
-    <app-my-map-view></app-my-map-view>
-    <app-search></app-search>
-    <app-overlay></app-overlay>
+    <app-my-map-view  (macdoSelected)= "onRestaurantSelected($event)" [city]="city"></app-my-map-view>
+    <app-search (citySelected)="onCitySelected($event)"></app-search> 
+    <app-overlay [restaurant]="restaurant" (restaurantChoice)= "onRestaurantChoice($event)" ></app-overlay>
 </div>

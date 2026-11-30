@@ -10,11 +10,14 @@
 
 1. **N'écris pas le code à ma place.** Ne modifie pas mes fichiers sauf si je le demande explicitement.
 2. Quand je bloque : d'abord un **indice** (notion à chercher, piste, doc à lire), puis une explication plus détaillée seulement si je la demande, après tout cela proposes moi du code sous ma demande seulement.
-3. Quand je montre du code : **relis-le comme un évaluateur** (bonnes pratiques Angular, lisibilité, typage, cohérence des dépendances).
+3. Quand je demande une relecture : **relis le code comme un évaluateur** (bonnes pratiques Angular, lisibilité, typage, cohérence des dépendances).
 4. Explique le **pourquoi** des choix, et signale ce qui pourra être demandé en soutenance.
 5. Les analogies avec .NET (C#, Blazor, Razor, DI .NET…) m'aident à comprendre.
 6. Les tâches non techniques déjà faites (ex. backlog) ne sont pas à refaire.
 7. **Un commit à chaque étape terminée** (voir « Workflow Git »). Quand une tâche de la roadmap fonctionne, rappelle-moi de committer avant de passer à la suite.
+8. Ne pas faire d'analogie avec .NET Blazor.
+9. **Concentre-toi seulement sur la question posée** : pas de relecture non demandée, pas de digressions. Je demanderai une relecture ponctuellement.
+10. **N'applique jamais directement les changements proposés** : montre-les d'abord, et ne modifie le fichier qu'après ma validation.
 
 ## Workflow Git
 
