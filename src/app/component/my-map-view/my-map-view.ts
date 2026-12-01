@@ -40,8 +40,10 @@ public options: MapOptions =
     }
 
     //Hard coded restaurant @ouput to send to  Home page ; --> thoem to be replaced by map marks
-    this.macdoSelected.emit({name:"macdo bussy",adress:"Bussy saint george"})
-    
+this.macdoSelected.emit({
+  id: 1, name: 'macdo bussy', address: 'Bussy saint george',
+  latitude: 48.836405, longitude: 2.710045,
+});    
   }
   
   

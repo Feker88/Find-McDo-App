@@ -14,7 +14,7 @@ import { Restaurant } from '../../models/restaurants';
 export class Home {
 
 
-public city: City  = {name:"Bussy-saint-george",latitude:48.836405,longitude:2.710045};
+public city: City |undefined ;
 public restaurant: Restaurant|undefined
 
 
