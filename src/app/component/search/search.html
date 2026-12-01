@@ -12,4 +12,15 @@
             </svg>
         </button>
     </div>
+    @if(cityList().length)
+    {
+        <ul class="search-results">
+            @for(loopcity of cityList(); track $index)
+            {
+            <li>
+                <button class="search-result" type="button" (click)="chooseCityFromList(loopcity)">{{loopcity.name}}</button>
+            </li>
+            }
+        </ul>
+    }
 </div>
